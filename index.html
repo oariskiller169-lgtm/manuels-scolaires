@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Manuels Scolaires Gratuits</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #4b5563;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 999px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Manuels scolaires</h1>
+        <p>Lis les manuels scolaires directement en ligne, depuis ton navigateur.</p>
+
+        <div style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+            <div style="padding: 15px; border-radius: 10px; background: #eff6ff; text-align: left;">
+                <h2 style="margin: 0 0 5px; color:#1e3a8a; font-size:18px;">📋 Liste officielle des manuels</h2>
+                <p style="margin: 0 0 10px; color:#4b5563; font-size:14px;">
+                    Document PDF avec la liste des manuels scolaires autorisés.
+                </p>
+                <button class="btn" onclick="window.location.href='liste-manuels.html'">
+                    Ouvrir la liste
+                </button>
+            </div>
+
+            <div style="padding: 15px; border-radius: 10px; background: #eef2ff; text-align: left;">
+                <h2 style="margin: 0 0 5px; color:#1e3a8a; font-size:18px;">📘 Manuel de Mathématiques</h2>
+                <p style="margin: 0 0 10px; color:#4b5563; font-size:14px;">
+                    Manuel de maths pour réviser les chapitres principaux.
+                </p>
+                <button class="btn" onclick="window.open('pdf/manuel-maths.pdf', '_blank')">
+                    Lire le manuel
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
